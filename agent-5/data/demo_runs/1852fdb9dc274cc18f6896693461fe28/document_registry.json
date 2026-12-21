@@ -1,0 +1,12 @@
+{
+    "e5efcdae-bf5a-49bc-941d-141e880f9ebe": {
+        "document_id": "4a9fab71-93b2-4d59-a5e4-911852c14527",
+        "version_id": "e5efcdae-bf5a-49bc-941d-141e880f9ebe",
+        "document_name": "employee_handbook.md",
+        "source": "C:\\Users\\vnoel\\OneDrive\\Learn\\AI Agents Challenge 30-day\\30day-AI-Agents-Challenge\\agent-5\\data\\demo_runs\\1852fdb9dc274cc18f6896693461fe28\\employee_handbook.md",
+        "content_hash": "6c43b0247261da773f93cbe55b22f5672e668c916fcbbc4209880058cd0afcf4",
+        "metadata": {
+            "department": "HR"
+        }
+    }
+}

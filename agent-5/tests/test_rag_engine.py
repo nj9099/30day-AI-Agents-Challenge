@@ -51,6 +51,7 @@ def test_rag_engine_generates_answer():
             }
 
     class FakeAnswerGenerator:
+        
         def generate(self, question, context):
             return "Employees receive 12 weeks of paid leave. [Source 1]"
         
